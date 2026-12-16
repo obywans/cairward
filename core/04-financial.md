@@ -34,7 +34,7 @@ Run each and show the effect on cash and DSCR:
 - Supply failure or price rise.
 - Wage rise.
 - Extra capital need.
-The percentages are test inputs, not forecasts. Say so.
+The percentages are test inputs, not forecasts. Say so. When a named source gives real ranges for the sector or the place (price lists, supplier quotes, sector statistics), use those ranges and cite the source.
 
 ## Output
 One table with the three scenarios, the break-even point, the cash low point, the funding gap and the months to profit. State which numbers are ESTIMATE and which are VERIFIED.

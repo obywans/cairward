@@ -156,10 +156,10 @@ class Rules012(unittest.TestCase):
     def read(self, rel):
         return (ROOT / rel).read_text(encoding="utf-8")
 
-    def test_capital_flag_is_a_heuristic(self):
+    def test_no_invented_capital_threshold(self):
         t = self.read("core/05-banking.md")
-        self.assertIn("screening rule", t)
-        self.assertIn("HYPOTHESIS", t)
+        self.assertIn("lender minimum own capital: UNKNOWN", t)
+        self.assertNotIn("20 percent", t)
 
     def test_discard_vs_not_yet_test(self):
         self.assertIn("Can the user change this fact", self.read("core/07-verdict-and-modes.md"))
@@ -191,8 +191,9 @@ class Rules013(unittest.TestCase):
 
     def test_reasonable_time_and_gap(self):
         t = self.read("core/07-verdict-and-modes.md")
-        self.assertIn("about 12 months", t)
-        self.assertIn("more than ten times the own capital", t)
+        self.assertNotIn("12 months", t)
+        self.assertNotIn("ten times", t)
+        self.assertIn("means that exist", t)
 
     def test_unknown_institutions_not_invented(self):
         self.assertIn("in-scope institutions for <country>: UNKNOWN", self.read("core/05-banking.md"))
@@ -205,6 +206,32 @@ class Rules013(unittest.TestCase):
 
     def test_changelog_has_013(self):
         self.assertIn("## 0.1.3", self.read("CHANGELOG.md"))
+
+
+class Rules014(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_rule_1b_real_data(self):
+        t = self.read("core/00-principles.md")
+        self.assertIn("1b. Compare with real data", t)
+        self.assertIn("thresholds, ratios, percentages and time limits", t)
+
+    def test_loan_is_not_a_source(self):
+        self.assertIn("funding gap: no source named", self.read("core/05-banking.md"))
+
+    def test_next_turn_slot(self):
+        self.assertIn("Questions for the next turn", self.read("core/07-verdict-and-modes.md"))
+        self.assertIn("Questions for the next turn", self.read("SKILL.md"))
+
+    def test_no_invented_numbers_anywhere(self):
+        for rel in ("core/00-principles.md", "core/02-interview.md", "core/05-banking.md", "core/07-verdict-and-modes.md"):
+            t = self.read(rel)
+            for bad in ("20 percent", "ten times", "12 months"):
+                self.assertNotIn(bad, t, rel)
+
+    def test_changelog_has_014(self):
+        self.assertIn("## 0.1.4", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":

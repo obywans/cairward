@@ -16,14 +16,13 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
-Then: **Uncertainties that could change the decision** (list), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN).
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count the labelled items that you wrote in the verdict, also in a DISCARD.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
 - **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
-- Test between the two: "Can the user change this fact, in reasonable time, with means within reach?" Yes: DO NOT INVEST YET. No: DISCARD. State the test result in one line.
-  - Reasonable time: about 12 months. Means within reach: what the user states (own money, named partners, assets) and sources the user could realistically approach. This is a Cairward heuristic.
-  - If the funding gap is more than ten times the own capital and the user names no other source, DISCARD the plan as stated and say that a smaller plan can be evaluated as a new case. This is a heuristic and a HYPOTHESIS, not a bank rule.
+- Test between the two: "Can the user change this fact with means that exist?" Yes: DO NOT INVEST YET. No: DISCARD. State the result in one line. Rule 12 plans skip this test.
+  - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
   - Own capital that the user has not shown stays USER-STATED. Ask for proof (for example a bank statement) before counting it as VERIFIED.
 - **MORE RESEARCH REQUIRED**: key facts are missing or not checked.
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.

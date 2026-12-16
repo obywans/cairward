@@ -2,6 +2,16 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.4
+- Removed three invented rules of thumb from 0.1.2 and 0.1.3: the 20 percent own-capital flag, the "ten times the own capital" rule and the 12-month limit. They had no source. The skill now calculates ratios from the numbers of the user (ESTIMATE) and takes lender minimums only from a named source, otherwise UNKNOWN.
+- New rule 1b: compare each price, cost, fee, permit and lender term with a named current source. Without browsing, list the real data needed and where to find it.
+- The loan requested is not a source for the own-capital part. "Funding gap: no source named" is its own finding.
+- Test between DISCARD and DO NOT INVEST YET: "Can the user change this fact with means that exist?" Rule 12 plans skip it.
+- The verdict format has a "Questions for the next turn" slot. SKILL.md step 4 follows the one-turn case.
+- Rule 12 notes a difference between a fact of the user (for example an age) and the law, marked HYPOTHESIS.
+- Institution names in core/05 are pointers from memory, labelled HYPOTHESIS and "to check". Regional authorities are added to the types for unknown territories.
+- The count of evidence labels also applies to a DISCARD verdict. Stress-test percentages use real sector ranges when a named source gives them.
+
 ## 0.1.3
 - Illegal or harmful plans: new rule 12. A plan that is clearly illegal on its face gets DISCARD without browsing, with the law marked HYPOTHESIS.
 - Bank answer: the blocker sentence wins when both fit. Without a loan request the view is conditional. A future hire who is not in place counts as "no qualified person in place".
