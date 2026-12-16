@@ -2,6 +2,14 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.9
+- Source check. Each institution that core/05-banking.md names was read on its official page on 2026-12-16: ICO, CDTI, ENISA (Spain), CESGAR and the SGR, CIRBE, the Banco de España, EIB, EIF, the ECB statistics page, and the Zanzibar status from the Zanzibar Investment Guide 2023. The table is in references/sources.md. The old description "national lender for innovative firms" and the phrase "programmes through local banks" are gone because the pages do not say them.
+- Not confirmed and written as such: CERSA (its site did not answer), the content of the EBA guidelines, the regional development agencies and other bodies of Tanzania and Zanzibar.
+- Blocker list: each item is a blocker only when the user states it or a named source shows it. Missing data is "Not assessable". "No own capital" means the user states zero.
+- The Warning line is added whenever the own share can be computed, without a judgment of size. "Collateral: not stated" when collateral is not mentioned.
+- DISCARD and DO NOT INVEST YET have separate example lists. An evidence item is defined. The "loan of up to X" sentence belongs to BANKER MODE.
+- Formulas in core/04 are labelled as definitions, not claims. A legal difference in rule 12 is a "believed" difference and not a threshold.
+
 ## 0.1.8
 - Funding-gap state renamed to "funding gap: only the requested loan is named (not secured)", so it no longer clashes with "a requested loan is not a covered source". New state "funding gap: not computable (need UNKNOWN)". The loan-only state is a finding, not yet a blocker.
 - Small own share: the bank answer carries one "Warning:" line (share as ESTIMATE, no collateral stated, the lender minimum decides) without a verdict and without a threshold.

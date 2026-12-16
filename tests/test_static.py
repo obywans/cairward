@@ -241,7 +241,7 @@ class Rules015(unittest.TestCase):
     def test_rule12_bank_sentence(self):
         t = self.read("core/05-banking.md")
         self.assertIn("the core activity is illegal or harmful", t)
-        self.assertIn("an illegal or harmful core activity", t)
+        self.assertIn("illegal or harmful core activity", t)
 
     def test_funding_gap_states(self):
         t = self.read("core/05-banking.md")
@@ -335,6 +335,34 @@ class Rules018(unittest.TestCase):
 
     def test_changelog_has_018(self):
         self.assertIn("## 0.1.8", self.read("CHANGELOG.md"))
+
+
+class Rules019(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_no_unchecked_descriptions(self):
+        t = self.read("core/05-banking.md")
+        self.assertNotIn("national lender for innovative firms", t)
+        self.assertNotIn("through local banks", t)
+        self.assertNotIn("pointers from memory", t)
+
+    def test_sources_table(self):
+        s = self.read("references/sources.md")
+        self.assertIn("## Checked on 2026-12-16", s)
+        self.assertIn("NOT confirmed", s)
+        for name in ("ICO", "CDTI", "ENISA", "CIRBE", "EIF", "Zanzibar status"):
+            self.assertIn("| " + name, s)
+
+    def test_cersa_not_described_as_confirmed(self):
+        self.assertIn("is not confirmed here", self.read("core/05-banking.md"))
+
+    def test_blocker_rule_and_item_definition(self):
+        self.assertIn("Missing data is not a blocker", self.read("core/05-banking.md"))
+        self.assertIn("An item is one statement", self.read("core/07-verdict-and-modes.md"))
+
+    def test_changelog_has_019(self):
+        self.assertIn("## 0.1.9", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":

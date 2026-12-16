@@ -16,7 +16,7 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
-Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. An item is one statement that carries one label in the verdict (a number, a fact or a missing datum). A table row is one item. Do not count one statement twice. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
@@ -28,7 +28,7 @@ Then: **Uncertainties that could change the decision** (list), **Questions for t
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.
 - **POTENTIALLY ATTRACTIVE OPPORTUNITY**: evidence is strong and risks are manageable. Still not a guarantee.
 
-Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed without browsing only when the user's own statements decide it. Examples: the stated own capital is below the stated need, the user's own plan has costs above revenue, the user names a legal blocker, or the plan is clearly illegal on its face. Missing figures are not a reason for either class: use MORE RESEARCH REQUIRED and ask for the figures.
+Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed without browsing only when the user's own statements decide it. Examples for DO NOT INVEST YET: the stated own capital is below the stated need, a permit is not yet requested, nobody qualified is in place. Examples for DISCARD: the plan of the user has costs above revenue at any volume, the plan is clearly illegal on its face (rule 12), or the own statements of the user close every source of money. Missing figures are not a reason for either class: use MORE RESEARCH REQUIRED and ask for the figures.
 
 Question 7 ("Would a bank lend?") follows core/05-banking.md. If the data are missing, answer "Not assessable: <list of missing data>". Say "I would not lend on these data" only when a stated fact is a blocker (for example no own capital). Never answer "probably".
 Do not give a probability of success or a numeric score.

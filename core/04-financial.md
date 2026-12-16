@@ -11,6 +11,7 @@ Running: staff, fixed costs, variable costs, tax, social security, insurance, ma
 Cash: working capital, monthly cash flow, minimum cash balance, months to break-even, extra funding need, time to profit.
 
 ## Formulas
+These are definitions and arithmetic used by this skill. They are not claims about the world. Name the source of any input.
 - Break-even revenue = fixed costs / contribution margin ratio.
 - Contribution margin ratio = (price - variable cost) / price.
 - Cash available for debt service (CFADS) = operating cash flow after tax and capex needed to keep the business running.
