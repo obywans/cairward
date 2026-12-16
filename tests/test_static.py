@@ -403,5 +403,27 @@ class Rules0110(unittest.TestCase):
         self.assertIn("## 0.1.10", self.read("CHANGELOG.md"))
 
 
+class Rules0111(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_codex_adapter_reports_the_test(self):
+        t = self.read("adapters/codex.md")
+        self.assertIn("Use the cairward skill.", t)
+        self.assertIn("was not tested", t)
+
+    def test_untested_adapters_say_so(self):
+        self.assertIn("Not tested", self.read("adapters/gemini.md"))
+        self.assertIn("Not tested", self.read("adapters/chatgpt.md"))
+
+    def test_no_pending_line_and_single_verdict_class(self):
+        t = self.read("core/07-verdict-and-modes.md")
+        self.assertIn("do not write a PENDING line", t)
+        self.assertIn("The verdict class appears only in the VERDICT line", t)
+
+    def test_changelog_has_0111(self):
+        self.assertIn("## 0.1.11", self.read("CHANGELOG.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -357,7 +357,9 @@ No long report. Use this exact structure:
 
 In a rule 12 case, answer 1, 7 and 10 and write "not assessed (rule 12)" for the others.
 
-Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. An item is one statement that carries one label in the verdict (a number, a fact or a missing datum). A table row is one item. Do not count one statement twice. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
+The verdict class appears only in the VERDICT line. In items 1 to 10, answer in plain words (yes, no, not assessable, UNKNOWN) and do not write a second verdict class.
+
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. An item is one statement that carries one label in the verdict (a number, a fact or a missing datum). A table row is one item. Do not count one statement twice. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them and do not write a PENDING line in the evidence status.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.

@@ -2,6 +2,11 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.11
+- Codex test (codex-cli 0.177.3, 2026-12-16): the skill ran only when the prompt named it. The adapter now says so, and says that the AGENTS.md pointer was not tested.
+- The Gemini and ChatGPT adapters state "Not tested".
+- The evidence status has no PENDING line. The verdict class appears only in the VERDICT line, and items 1 to 10 use plain words. Both came from the Codex run.
+
 ## 0.1.10
 - DO NOT INVEST YET is defined by an unmet condition, not by a bank blocker. A gap covered only by the requested loan is an unmet condition and not yet a bank blocker. This removes the clash between core/07 and core/05.
 - The Warning line states the collateral as "stated by the user", "not stated" or "the user states no other assets". It also applies when no loan was requested. The first recommendation fixes the blocker that carries the verdict.
