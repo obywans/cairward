@@ -174,5 +174,38 @@ class Rules012(unittest.TestCase):
             self.assertIn("## " + v, c)
 
 
+class Rules013(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_illegal_plan_rule(self):
+        t = self.read("core/00-principles.md")
+        self.assertIn("12. Illegal or harmful plans", t)
+        self.assertIn("HYPOTHESIS", t)
+
+    def test_bank_sentence_precedence_and_conditional(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("the blocker sentence wins", t)
+        self.assertIn("If you applied for a loan", t)
+        self.assertIn("no qualified person in place", t)
+
+    def test_reasonable_time_and_gap(self):
+        t = self.read("core/07-verdict-and-modes.md")
+        self.assertIn("about 12 months", t)
+        self.assertIn("more than ten times the own capital", t)
+
+    def test_unknown_institutions_not_invented(self):
+        self.assertIn("in-scope institutions for <country>: UNKNOWN", self.read("core/05-banking.md"))
+
+    def test_one_turn_and_open_items(self):
+        t = self.read("core/02-interview.md")
+        self.assertIn("Questions for the next turn", t)
+        self.assertIn("A question with two parts counts as one question", t)
+        self.assertIn("missing price", t)
+
+    def test_changelog_has_013(self):
+        self.assertIn("## 0.1.3", self.read("CHANGELOG.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

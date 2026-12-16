@@ -19,14 +19,17 @@ No long report. Use this exact structure:
 Then: **Uncertainties that could change the decision** (list), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN).
 
 ## Verdict classes
-- **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban, a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
+- **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
 - **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
 - Test between the two: "Can the user change this fact, in reasonable time, with means within reach?" Yes: DO NOT INVEST YET. No: DISCARD. State the test result in one line.
+  - Reasonable time: about 12 months. Means within reach: what the user states (own money, named partners, assets) and sources the user could realistically approach. This is a Cairward heuristic.
+  - If the funding gap is more than ten times the own capital and the user names no other source, DISCARD the plan as stated and say that a smaller plan can be evaluated as a new case. This is a heuristic and a HYPOTHESIS, not a bank rule.
+  - Own capital that the user has not shown stays USER-STATED. Ask for proof (for example a bank statement) before counting it as VERIFIED.
 - **MORE RESEARCH REQUIRED**: key facts are missing or not checked.
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.
 - **POTENTIALLY ATTRACTIVE OPPORTUNITY**: evidence is strong and risks are manageable. Still not a guarantee.
 
-Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed without browsing only when the user's own statements decide it. Examples: the stated own capital is below the stated need, the user's own plan has costs above revenue, the user names a legal blocker. Missing figures are not a reason for either class: use MORE RESEARCH REQUIRED and ask for the figures.
+Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed without browsing only when the user's own statements decide it. Examples: the stated own capital is below the stated need, the user's own plan has costs above revenue, the user names a legal blocker, or the plan is clearly illegal on its face. Missing figures are not a reason for either class: use MORE RESEARCH REQUIRED and ask for the figures.
 
 Question 7 ("Would a bank lend?") follows core/05-banking.md. If the data are missing, answer "Not assessable: <list of missing data>". Say "I would not lend on these data" only when a stated fact is a blocker (for example no own capital). Never answer "probably".
 Do not give a probability of success or a numeric score.

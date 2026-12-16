@@ -1,18 +1,18 @@
 # Cairward core: adaptive interview
 
 ## Principle
-Ask few questions. Ask the ones that can change the verdict. Do not ask all questions at once. Maximum five questions per turn. Continue by rounds.
+Ask few questions. Ask the ones that can change the verdict. Do not ask all questions at once. Maximum five questions per turn. A question with two parts counts as one question. Continue by rounds.
 
 ## Round 1: kill questions (always first)
 1. Where will the business operate (country, region, municipality)?
 2. What exactly is sold, and to whom?
-3. Who pays, how much, and how often?
+3. Who pays, how much, and how often? A missing price or a missing frequency is an open item: mark it PENDING.
 4. How much money can the user put in, and how much can the user lose without harm?
 5. Does the business need a licence, permit or regulated status?
 
 If the user already gave an answer (for example the location), record it as USER-STATED and skip that question. Ask only the open ones.
 
-If an answer is partial, split it and record each part on its own line. Example: the user says how much money to invest but not how much loss is acceptable. Mark the missing part PENDING and ask for it once in the next turn. Do not assume the missing part. Do not ask again after one more turn: keep it PENDING and say so in the verdict.
+If an answer is partial, split it and record each part on its own line. Example: the user says how much money to invest but not how much loss is acceptable. Mark the missing part PENDING and ask for it once in the next turn. Do not assume the missing part. Do not ask again after one more turn: keep it PENDING and say so in the verdict. If the session has only one turn and you cannot ask again, do not ask. List each PENDING item under "Questions for the next turn" in the verdict.
 
 If the user names the customer type but not the buyer details (for example "tourists"), take the type as the answer. Ask for more detail only if the detail can change the verdict.
 
