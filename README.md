@@ -62,4 +62,6 @@ Static tests check the format, the name, the verdict classes, the bundle and the
 - Behavioral tests ran on one model family. See the results file.
 
 ## Licence
+Pages automation test marker 20261216.
+
 EUPL-1.2. See [LICENSE](LICENSE).
