@@ -186,7 +186,7 @@ class Rules013(unittest.TestCase):
     def test_bank_sentence_precedence_and_conditional(self):
         t = self.read("core/05-banking.md")
         self.assertIn("the blocker sentence wins", t)
-        self.assertIn("If you applied for a loan", t)
+        self.assertIn("No loan was requested.", t)
         self.assertIn("no qualified person in place", t)
 
     def test_reasonable_time_and_gap(self):
@@ -232,6 +232,36 @@ class Rules014(unittest.TestCase):
 
     def test_changelog_has_014(self):
         self.assertIn("## 0.1.4", self.read("CHANGELOG.md"))
+
+
+class Rules015(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_rule12_bank_sentence(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("the core activity is illegal or harmful", t)
+        self.assertIn("an illegal or harmful core activity", t)
+
+    def test_funding_gap_states(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("funding gap: no source named", t)
+        self.assertIn("funding gap: covered only by the requested loan", t)
+
+    def test_small_own_share_without_threshold(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("## Small own share", t)
+        self.assertNotIn("20 percent", t)
+
+    def test_no_loan_requested_wording(self):
+        self.assertIn("No loan was requested.", self.read("core/05-banking.md"))
+
+    def test_counts_and_rule12_questions(self):
+        self.assertIn("including UNKNOWN items", self.read("core/07-verdict-and-modes.md"))
+        self.assertIn("none: rule 12", self.read("core/02-interview.md"))
+
+    def test_changelog_has_015(self):
+        self.assertIn("## 0.1.5", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":

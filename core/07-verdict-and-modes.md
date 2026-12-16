@@ -16,7 +16,7 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
-Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count the labelled items that you wrote in the verdict, also in a DISCARD.
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.

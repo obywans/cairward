@@ -2,6 +2,15 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.5
+- Rule 12 has its own bank sentence and is on the blocker list: "I would not lend: the core activity is illegal or harmful."
+- Without a loan request the view reads: "No loan was requested. On these data I would not lend."
+- "Funding gap" has two states: "no source named" and "covered only by the requested loan". A requested loan is a request, not a covered source.
+- New section "Small own share": state the share and the missing collateral side by side, say that the lender minimum decides, and make checking it the first recommendation. No invented threshold, and no "would not lend" without a stated blocker or a source.
+- "No qualified person in place" stands on the business fact. The legal requirement is HYPOTHESIS if not confirmed.
+- Evidence counts include UNKNOWN items and are counts of items written, not an audit.
+- A rule 12 case writes "none: rule 12" under the questions for the next turn.
+
 ## 0.1.4
 - Removed three invented rules of thumb from 0.1.2 and 0.1.3: the 20 percent own-capital flag, the "ten times the own capital" rule and the 12-month limit. They had no source. The skill now calculates ratios from the numbers of the user (ESTIMATE) and takes lender minimums only from a named source, otherwise UNKNOWN.
 - New rule 1b: compare each price, cost, fee, permit and lender term with a named current source. Without browsing, list the real data needed and where to find it.

@@ -33,17 +33,21 @@ Other jurisdictions: use the national development bank and the regulator of that
 - "Not assessable: <list of the missing data>." (Use it when the data are missing and no stated fact is a blocker.)
 - "I would not lend on these data." (Only when a stated fact is a blocker.)
 - If both sentences fit, the blocker sentence wins. A stated fact is a blocker when it is on the list at the end of this file and the user states it. A low share of own capital alone is not a blocker, because the lender minimum is UNKNOWN until checked.
-- If the user did not ask for a loan, give the bank view as conditional: "If you applied for a loan on these data: ..."
+- If the user did not ask for a loan, start with "No loan was requested." and then give the sentence above as a view on the data: "No loan was requested. On these data I would not lend."
+- If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it.
 - "I would consider a loan of up to X if conditions A and B hold." (Only with VERIFIED or labelled ESTIMATE inputs.)
 
 ## Own capital
 Do not state a minimum percentage as a rule. The own capital that a lender requires is a fact of that lender: find it in a named current source (the terms of the lender or of the guarantee scheme). If you cannot browse, write "lender minimum own capital: UNKNOWN". Calculate the share of own capital from the numbers of the user and show it as ESTIMATE with its inputs. Own capital that the user cannot show is not own capital.
 
 ## Source of the funding gap
-The loan that the user asks for is not a source for the own-capital part. A source is own money, partners, investors, a grant or a named other lender. If the user names none for the part that the loan does not cover, write "funding gap: no source named".
+Funding gap: the part of the need that no source covers. A requested loan is a request, not a covered source. A source is own money, partners, investors, a grant or a named lender that has agreed. Write one of two states: "funding gap: no source named" (nothing covers it) or "funding gap: covered only by the requested loan" (and add "lender minimum own capital: UNKNOWN" if you did not check it).
+
+## Small own share
+State the share of own capital (ESTIMATE, with inputs) and the stated absence of collateral side by side. Say that the lender minimum decides, and make "check the lender minimum and the collateral it asks for" the first recommendation. Do not turn the verdict into "would not lend" without a stated blocker or a source. Do not call the case viable either.
 
 ## Experience of the owner
-No experience in the sector is a risk, not a blocker by itself. List it among the main risks and say how it weakens the bank view (capacity and character). It becomes a blocker when the law or the licence requires a qualification that the user does not have, or when the business depends on a person who lacks the skill and no partner or manager covers it. That person is the one who holds the licensed or core skill. If this is a future hire who is not yet in place, write "no qualified person in place" as the blocker.
+No experience in the sector is a risk, not a blocker by itself. List it among the main risks and say how it weakens the bank view (capacity and character). It becomes a blocker when the law or the licence requires a qualification that the user does not have, or when the business depends on a person who lacks the skill and no partner or manager covers it. That person is the one who holds the licensed or core skill. If this is a future hire who is not yet in place, write "no qualified person in place" as the blocker. The blocker stands on the business fact (nobody in place holds the core skill). If you cannot confirm that the law requires a qualified person, mark that part HYPOTHESIS and do not wait for it.
 
 ## Blockers that usually stop approval
-No own capital, no repayment capacity in the pessimistic case, unproven demand, missing permit, key-person dependence, a funding gap with no source, debt already too high.
+No own capital, no repayment capacity in the pessimistic case, unproven demand, missing permit, key-person dependence, a funding gap with no source, debt already too high, an illegal or harmful core activity.
