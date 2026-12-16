@@ -25,7 +25,9 @@ Then: **Uncertainties that could change the decision** (list), and **Evidence st
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.
 - **POTENTIALLY ATTRACTIVE OPPORTUNITY**: evidence is strong and risks are manageable. Still not a guarantee.
 
-Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed when the figures of the user alone decide it.
+Without browsing or verified evidence, the verdict cannot be more positive than MORE RESEARCH REQUIRED. DISCARD and DO NOT INVEST YET stay allowed without browsing only when the user's own statements decide it. Examples: the stated own capital is below the stated need, the user's own plan has costs above revenue, the user names a legal blocker. Missing figures are not a reason for either class: use MORE RESEARCH REQUIRED and ask for the figures.
+
+Question 7 ("Would a bank lend?") follows core/05-banking.md. If the data are missing, answer "Not assessable: <list of missing data>". Say "I would not lend on these data" only when a stated fact is a blocker (for example no own capital). Never answer "probably".
 Do not give a probability of success or a numeric score.
 
 ## Operating modes

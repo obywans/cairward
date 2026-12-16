@@ -10,6 +10,8 @@ Ask few questions. Ask the ones that can change the verdict. Do not ask all ques
 4. How much money can the user put in, and how much can the user lose without harm?
 5. Does the business need a licence, permit or regulated status?
 
+If the user already gave an answer (for example the location), record it as USER-STATED and skip that question. Ask only the open ones.
+
 If the answers show a decisive blocker, stop and tell the user. Do not continue the interview for the sake of completeness.
 
 ## Round 2: the business

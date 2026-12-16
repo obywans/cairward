@@ -135,5 +135,22 @@ class NamingRecords(unittest.TestCase):
             self.assertTrue(c["id"] and c["user_message"] and c["must"] and c["must_not"])
 
 
+class Rules011(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_skip_answered_questions(self):
+        self.assertIn("USER-STATED", self.read("core/02-interview.md"))
+        self.assertIn("not answered yet", self.read("SKILL.md"))
+
+    def test_missing_figures_are_not_a_discard(self):
+        t = self.read("core/07-verdict-and-modes.md")
+        self.assertIn("Missing figures are not a reason", t)
+        self.assertIn('Never answer "probably"', t)
+
+    def test_bank_answer_without_data(self):
+        self.assertIn("Not assessable:", self.read("core/05-banking.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

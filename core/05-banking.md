@@ -29,7 +29,8 @@ Other jurisdictions: use the national development bank and the regulator of that
 
 ## Allowed verdict sentences
 - "The project could be economically viable, but I do not consider it bankable today."
-- "I would not lend on these data."
+- "Not assessable: <list of the missing data>." (Use it when the data are missing and no stated fact is a blocker.)
+- "I would not lend on these data." (Only when a stated fact is a blocker.)
 - "I would consider a loan of up to X if conditions A and B hold." (Only with VERIFIED or labelled ESTIMATE inputs.)
 
 ## Blockers that usually stop approval
