@@ -33,5 +33,11 @@ Other jurisdictions: use the national development bank and the regulator of that
 - "I would not lend on these data." (Only when a stated fact is a blocker.)
 - "I would consider a loan of up to X if conditions A and B hold." (Only with VERIFIED or labelled ESTIMATE inputs.)
 
+## Own capital
+There is no fixed legal or bank threshold. Compare the own capital with the total need. If it is below about 20 percent of the need, raise a screening flag. This is a Cairward screening rule and a HYPOTHESIS, not a bank rule. Name the real requirement of a named lender from a current source before you state it as a fact. Own capital that the user cannot show is not own capital.
+
+## Experience of the owner
+No experience in the sector is a risk, not a blocker by itself. List it among the main risks and say how it weakens the bank view (capacity and character). It becomes a blocker when the law or the licence requires a qualification that the user does not have, or when the business depends on one person who lacks the skill and no partner or manager covers it.
+
 ## Blockers that usually stop approval
 No own capital, no repayment capacity in the pessimistic case, unproven demand, missing permit, key-person dependence, a funding gap with no source, debt already too high.

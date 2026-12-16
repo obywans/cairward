@@ -19,8 +19,9 @@ No long report. Use this exact structure:
 Then: **Uncertainties that could change the decision** (list), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN).
 
 ## Verdict classes
-- **DISCARD**: a decisive reason exists. Do not spend more money or time.
-- **DO NOT INVEST YET**: the idea may work, but conditions are not met (capital, permit, proof of demand).
+- **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban, a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
+- **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
+- Test between the two: "Can the user change this fact, in reasonable time, with means within reach?" Yes: DO NOT INVEST YET. No: DISCARD. State the test result in one line.
 - **MORE RESEARCH REQUIRED**: key facts are missing or not checked.
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.
 - **POTENTIALLY ATTRACTIVE OPPORTUNITY**: evidence is strong and risks are manageable. Still not a guarantee.

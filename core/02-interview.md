@@ -12,6 +12,10 @@ Ask few questions. Ask the ones that can change the verdict. Do not ask all ques
 
 If the user already gave an answer (for example the location), record it as USER-STATED and skip that question. Ask only the open ones.
 
+If an answer is partial, split it and record each part on its own line. Example: the user says how much money to invest but not how much loss is acceptable. Mark the missing part PENDING and ask for it once in the next turn. Do not assume the missing part. Do not ask again after one more turn: keep it PENDING and say so in the verdict.
+
+If the user names the customer type but not the buyer details (for example "tourists"), take the type as the answer. Ask for more detail only if the detail can change the verdict.
+
 If the answers show a decisive blocker, stop and tell the user. Do not continue the interview for the sake of completeness.
 
 ## Round 2: the business

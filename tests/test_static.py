@@ -152,5 +152,27 @@ class Rules011(unittest.TestCase):
         self.assertIn("Not assessable:", self.read("core/05-banking.md"))
 
 
+class Rules012(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_capital_flag_is_a_heuristic(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("screening rule", t)
+        self.assertIn("HYPOTHESIS", t)
+
+    def test_discard_vs_not_yet_test(self):
+        self.assertIn("Can the user change this fact", self.read("core/07-verdict-and-modes.md"))
+
+    def test_partial_answers_and_experience(self):
+        self.assertIn("answer is partial", self.read("core/02-interview.md"))
+        self.assertIn("a risk, not a blocker by itself", self.read("core/05-banking.md"))
+
+    def test_changelog_lists_versions(self):
+        c = self.read("CHANGELOG.md")
+        for v in ("0.1.2", "0.1.1", "0.1.0"):
+            self.assertIn("## " + v, c)
+
+
 if __name__ == "__main__":
     unittest.main()
