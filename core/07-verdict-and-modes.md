@@ -16,13 +16,13 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
-Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit.
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
 - **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
 - Test between the two: "Can the user change this fact with means that exist?" Yes: DO NOT INVEST YET. No: DISCARD. State the result in one line. Rule 12 plans skip this test.
-  - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
+  - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). DISCARD for a capital gap is reachable when the own statements of the user close every source (for example the user says there is no partner, no investor, no other lender and the plan cannot be made smaller). Otherwise the result is DO NOT INVEST YET. Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
   - Own capital that the user has not shown stays USER-STATED. Ask for proof (for example a bank statement) before counting it as VERIFIED.
 - **MORE RESEARCH REQUIRED**: key facts are missing or not checked.
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.

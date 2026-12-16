@@ -34,4 +34,4 @@ Annual loan payment = 100,000 x 0.07 / (1 - 1.07^-7) = **18,555** per year.
 | Base | 26,000 | 1.40 |
 | Optimistic | 38,000 | 2.05 |
 
-A DSCR below 1.00 means the business cannot pay the loan from its own cash. A DSCR of about 1.2 to 1.3 or more is a common rule of thumb. Ask the lender for its own threshold. The pessimistic case decides the verdict.
+A DSCR below 1.00 means the business cannot pay the loan from its own cash. The minimum DSCR that a lender asks for is UNKNOWN here. Ask the lender for its own threshold. The pessimistic case decides the verdict.

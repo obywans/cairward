@@ -264,5 +264,29 @@ class Rules015(unittest.TestCase):
         self.assertIn("## 0.1.5", self.read("CHANGELOG.md"))
 
 
+class Rules016(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_no_dscr_rule_of_thumb(self):
+        for rel in ("core/04-financial.md", "examples/example-evaluation.md"):
+            t = self.read(rel)
+            self.assertNotIn("1.2 to 1.3", t, rel)
+            self.assertNotIn("rule of thumb in credit analysis", t, rel)
+        self.assertIn("lender minimum DSCR: UNKNOWN", self.read("core/04-financial.md"))
+
+    def test_rule12_order_and_gap(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("funding gap: not assessed (rule 12)", t)
+
+    def test_pending_not_counted_and_discard_reachable(self):
+        t = self.read("core/07-verdict-and-modes.md")
+        self.assertIn("Items marked PENDING are questions, not evidence", t)
+        self.assertIn("DISCARD for a capital gap is reachable", t)
+
+    def test_changelog_has_016(self):
+        self.assertIn("## 0.1.6", self.read("CHANGELOG.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

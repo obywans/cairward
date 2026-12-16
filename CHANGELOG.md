@@ -2,6 +2,12 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.6
+- Removed the DSCR rule of thumb (1.2 to 1.3) from core/04-financial.md and from the example. It had no named source. The skill now writes "lender minimum DSCR: UNKNOWN" unless a named source gives it. Only the arithmetic stays: DSCR below 1.00 means the cash does not cover the debt service.
+- Rule 12 bank sentence: "No loan was requested." comes first, and the funding gap reads "not assessed (rule 12)".
+- Evidence counts do not include PENDING items.
+- DISCARD for a capital gap is reachable only when the own statements of the user close every source. Otherwise DO NOT INVEST YET.
+
 ## 0.1.5
 - Rule 12 has its own bank sentence and is on the blocker list: "I would not lend: the core activity is illegal or harmful."
 - Without a loan request the view reads: "No loan was requested. On these data I would not lend."

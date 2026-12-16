@@ -195,7 +195,7 @@ Cash: working capital, monthly cash flow, minimum cash balance, months to break-
 - DSCR = CFADS / (interest + principal due in the period).
 - Runway (months) = cash / monthly net cash burn.
 
-Lenders set their own thresholds. A DSCR of about 1.2 to 1.3 or more is a common rule of thumb in credit analysis. Label it as a rule of thumb. Tell the user to ask the lender.
+Do not state a DSCR threshold as a rule of thumb. Each lender sets its own minimum. Find it in a named current source (the terms of that lender or of the guarantee scheme). If you cannot, write "lender minimum DSCR: UNKNOWN" and tell the user to ask the lender. The arithmetic is allowed: a DSCR below 1.00 means the cash available does not cover the debt service.
 
 ## Three scenarios
 1. **Pessimistic** (carries the most weight): low sales, slow ramp-up, late opening.
@@ -255,7 +255,7 @@ Other jurisdictions: use the national development bank and the regulator of that
 - "I would not lend on these data." (Only when a stated fact is a blocker.)
 - If both sentences fit, the blocker sentence wins. A stated fact is a blocker when it is on the list at the end of this file and the user states it. A low share of own capital alone is not a blocker, because the lender minimum is UNKNOWN until checked.
 - If the user did not ask for a loan, start with "No loan was requested." and then give the sentence above as a view on the data: "No loan was requested. On these data I would not lend."
-- If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it.
+- If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it. If no loan was requested, put "No loan was requested." first, then this sentence. In a rule 12 case write "funding gap: not assessed (rule 12)".
 - "I would consider a loan of up to X if conditions A and B hold." (Only with VERIFIED or labelled ESTIMATE inputs.)
 
 ## Own capital
@@ -327,13 +327,13 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
-Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit.
+Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
 - **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
 - Test between the two: "Can the user change this fact with means that exist?" Yes: DO NOT INVEST YET. No: DISCARD. State the result in one line. Rule 12 plans skip this test.
-  - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
+  - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). DISCARD for a capital gap is reachable when the own statements of the user close every source (for example the user says there is no partner, no investor, no other lender and the plan cannot be made smaller). Otherwise the result is DO NOT INVEST YET. Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
   - Own capital that the user has not shown stays USER-STATED. Ask for proof (for example a bank statement) before counting it as VERIFIED.
 - **MORE RESEARCH REQUIRED**: key facts are missing or not checked.
 - **VIABLE WITH CONDITIONS**: it works if named conditions hold. List them.

@@ -17,7 +17,7 @@ Cash: working capital, monthly cash flow, minimum cash balance, months to break-
 - DSCR = CFADS / (interest + principal due in the period).
 - Runway (months) = cash / monthly net cash burn.
 
-Lenders set their own thresholds. A DSCR of about 1.2 to 1.3 or more is a common rule of thumb in credit analysis. Label it as a rule of thumb. Tell the user to ask the lender.
+Do not state a DSCR threshold as a rule of thumb. Each lender sets its own minimum. Find it in a named current source (the terms of that lender or of the guarantee scheme). If you cannot, write "lender minimum DSCR: UNKNOWN" and tell the user to ask the lender. The arithmetic is allowed: a DSCR below 1.00 means the cash available does not cover the debt service.
 
 ## Three scenarios
 1. **Pessimistic** (carries the most weight): low sales, slow ramp-up, late opening.

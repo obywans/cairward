@@ -34,7 +34,7 @@ Other jurisdictions: use the national development bank and the regulator of that
 - "I would not lend on these data." (Only when a stated fact is a blocker.)
 - If both sentences fit, the blocker sentence wins. A stated fact is a blocker when it is on the list at the end of this file and the user states it. A low share of own capital alone is not a blocker, because the lender minimum is UNKNOWN until checked.
 - If the user did not ask for a loan, start with "No loan was requested." and then give the sentence above as a view on the data: "No loan was requested. On these data I would not lend."
-- If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it.
+- If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it. If no loan was requested, put "No loan was requested." first, then this sentence. In a rule 12 case write "funding gap: not assessed (rule 12)".
 - "I would consider a loan of up to X if conditions A and B hold." (Only with VERIFIED or labelled ESTIMATE inputs.)
 
 ## Own capital
