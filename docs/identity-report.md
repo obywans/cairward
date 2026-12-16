@@ -1,7 +1,7 @@
 # Cairward: name and digital identity report
 
 Date of checks: 2026-12-16, between 18:46 and 18:55 UTC. Method of each check is listed. Raw results are summarised here.
-Status of the name: **PROVISIONAL**. The official trademark search could not be completed. The owner created the email address cairward@proton.me on 2026-12-16 (stated by the owner, not checked by me).
+Status of the name: **PROVISIONAL**. EUIPO and TMview were searched; WIPO, OEPM and UK IPO were not. The owner created the email address cairward@proton.me on 2026-12-16 (stated by the owner, not checked by me).
 
 ## Selected name
 **Cairward** (pronounced "CAIR-ward").
@@ -67,9 +67,29 @@ Choice: Cairward. It is the easiest to pronounce in both languages and the best 
 - Account https://github.com/obywans is the planned owner. The repository name "cairward" is free in that account.
 - Nothing is published. The repository is local only.
 
-## Trademark: not legally cleared
-- TMview search by Obscura returned no readable results. A direct request to the TMview search API was rejected by the site firewall ("Request Rejected"). I did not try to get around it. Result: NOT RUN.
-- The only trademark evidence is from US aggregator sites (Justia, trademarkdir) in a web search. Under the geographic scope of this work this is a complement, not a base.
-- EUIPO eSearch plus, WIPO Global Brand Database, OEPM and UK IPO were not searched. They need an interactive browser.
-- The web search found no exact-name record. This is weak evidence. It is **not legally cleared**. No statement here means that the name is free to register.
-- Next step: search "cairward" in EUIPO eSearch plus, TMview, WIPO Global Brand Database, OEPM and UK IPO. Use classes 9, 35, 36, 42. For a registration, ask a trademark attorney.
+## Trademark: searched in EUIPO and TMview, not legally cleared
+Date: 2026-12-16, about 19:16 UTC. Tool: Firefox without a window, public search pages, no login.
+
+| Database | Query | Result |
+|---|---|---|
+| EUIPO eSearch plus (basic search) | "cairward" | 0 trade marks, 0 designs, 0 owners, 0 representatives |
+| TMview (fuzzy search, all offices) | "cairward" | 7 results, none named "Cairward" |
+
+The seven TMview results (similar names only):
+| Mark | Office | Status | Classes | Owner |
+|---|---|---|---|---|
+| **CARWARD** | EUIPO 019115177, filed 2024-12-04 | Registered | 35, 41, 42 | Kühnen, Andreas Hans |
+| AIRWARD | WIPO 1661633, filed 2022-03-18 | Registered | 42 | Boehringer Ingelheim International GmbH |
+| AIRWARD | Austria OPA, 2017 | Registered | 35, 41 | RLQ Medien GmbH |
+| AIRWARD | Germany DPMA, 2022 | Registered | 42 | Boehringer Ingelheim International GmbH |
+| CARRWARD | USPTO, 2021 | Registered | 24 (textiles) | Zheng, Chenyang |
+| Airward | WIPO, 2026-12-04 | Applied | 42 | Boehringer Ingelheim International GmbH |
+| Airward | Germany DPMA, 2026-09-30 | Registered | 42 | Boehringer Ingelheim International GmbH |
+
+Reading (not legal advice):
+- No identical mark exists in these two databases on this date.
+- **CARWARD** (EUIPO, classes 35, 41, 42: marketing, sales training, computer design) differs from "Cairward" by one letter and sounds close. It overlaps class 35 and class 42. This is the main risk of an opposition if Cairward is ever filed in the EU.
+- AIRWARD (class 42, software services) is also close in sound and spelling.
+- Only WIPO's Global Brand Database, OEPM and UK IPO remain unsearched.
+- The result is a fact about two searches on one date. It is **not legally cleared**. A trademark attorney must judge the similarity before any filing.
+- Cairward is used here as a name for a free, non-commercial project. Nothing is filed.
