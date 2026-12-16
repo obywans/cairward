@@ -30,7 +30,7 @@ Run each and show the effect on cash and DSCR:
 - Sales down.
 - Costs up.
 - Opening delay.
-- Loss of the largest customer.
+- Loss of the largest customer or of the key person (for example the only dentist or chef).
 - Supply failure or price rise.
 - Wage rise.
 - Extra capital need.

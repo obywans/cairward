@@ -2,6 +2,15 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.8
+- Funding-gap state renamed to "funding gap: only the requested loan is named (not secured)", so it no longer clashes with "a requested loan is not a covered source". New state "funding gap: not computable (need UNKNOWN)". The loan-only state is a finding, not yet a blocker.
+- Small own share: the bank answer carries one "Warning:" line (share as ESTIMATE, no collateral stated, the lender minimum decides) without a verdict and without a threshold.
+- No experience and key-person dependence are one finding: the risk and the blocker, and the blocker carries the verdict.
+- New section "Lender country", and the interview asks which country and lender the loan would come from.
+- The stress test "loss of the largest customer" also covers the key person.
+- A figure of the user stays USER-STATED and may carry "check: <source type>".
+- Rule 1 states that it covers statements about the world. The structure of the method (five checks, three scenarios, the question limit) is design, not a claim.
+
 ## 0.1.7
 - Removed the stress-test percentages and months (sales down 20 to 40, costs up 10 to 20, delay of 3 to 6). They came from memory. The size of each shock now comes from real data in a named source, supplier quotes or the past figures of the business, or from a test size that the user gives and the skill labels "test input, not a forecast".
 - The worked example no longer says "at least 3 months of fixed costs", "weak" or "a lender will ask for more". It shows the share as ESTIMATE and the lender minimum as UNKNOWN.

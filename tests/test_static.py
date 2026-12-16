@@ -246,7 +246,7 @@ class Rules015(unittest.TestCase):
     def test_funding_gap_states(self):
         t = self.read("core/05-banking.md")
         self.assertIn("funding gap: no source named", t)
-        self.assertIn("funding gap: covered only by the requested loan", t)
+        self.assertIn("funding gap: only the requested loan is named (not secured)", t)
 
     def test_small_own_share_without_threshold(self):
         t = self.read("core/05-banking.md")
@@ -305,6 +305,36 @@ class Rules017(unittest.TestCase):
 
     def test_changelog_has_017(self):
         self.assertIn("## 0.1.7", self.read("CHANGELOG.md"))
+
+
+class Rules018(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_gap_states_do_not_clash(self):
+        t = self.read("core/05-banking.md")
+        self.assertNotIn("covered only by the requested loan", t)
+        self.assertIn("funding gap: not computable (need UNKNOWN)", t)
+
+    def test_warning_line_without_threshold(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("Warning: own capital is", t)
+        self.assertNotIn("20 percent", t)
+
+    def test_one_finding_for_experience(self):
+        self.assertIn("the blocker carries the verdict", self.read("core/05-banking.md"))
+
+    def test_lender_country(self):
+        self.assertIn("lender country: UNKNOWN", self.read("core/05-banking.md"))
+        self.assertIn("Which country and which lender", self.read("core/02-interview.md"))
+
+    def test_rule1_scope_and_check_label(self):
+        t = self.read("core/00-principles.md")
+        self.assertIn("is design, not a claim about the world", t)
+        self.assertIn('USER-STATED; check:', t)
+
+    def test_changelog_has_018(self):
+        self.assertIn("## 0.1.8", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":
