@@ -288,5 +288,24 @@ class Rules016(unittest.TestCase):
         self.assertIn("## 0.1.6", self.read("CHANGELOG.md"))
 
 
+class Rules017(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_no_stress_numbers_from_memory(self):
+        t = self.read("core/04-financial.md")
+        for bad in ("20 to 40", "10 to 20", "3 to 6"):
+            self.assertNotIn(bad, t)
+        self.assertIn("Do not set the size of a shock from memory", t)
+
+    def test_example_has_no_invented_threshold(self):
+        t = self.read("examples/example-evaluation.md")
+        self.assertNotIn("at least 3 months", t)
+        self.assertNotIn("A lender will ask for more", t)
+
+    def test_changelog_has_017(self):
+        self.assertIn("## 0.1.7", self.read("CHANGELOG.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

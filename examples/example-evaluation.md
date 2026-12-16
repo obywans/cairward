@@ -13,11 +13,11 @@
 1. **Is the idea viable?** UNKNOWN. The model works only in the base case (see the table).
 2. **Is there a real opportunity?** UNKNOWN. Demand is USER-STATED. No source was checked.
 3. **How is the competition?** UNKNOWN. Competitors were not searched. Ask why other owners did not build kennels in this town.
-4. **Initial investment?** EUR 120,000 (USER-STATED). Working capital is not included. Add at least 3 months of fixed costs before opening (ESTIMATE, to compute).
-5. **Own capital?** EUR 20,000 is 16.7 percent of the investment (ESTIMATE). Weak. A lender will ask for more.
+4. **Initial investment?** EUR 120,000 (USER-STATED). Working capital is not included. Compute the fixed costs to cover until the first revenue from the real opening date and the cost list (ESTIMATE, to compute).
+5. **Own capital?** EUR 20,000 is 16.7 percent of the investment (ESTIMATE). The lender minimum own capital is UNKNOWN here: ask the lender.
 6. **How much could be financed?** Not assessable. Personal solvency, debts and guarantees are not given.
 7. **Would a bank lend on these data?** No. In the pessimistic case the cash available for debt service does not cover the loan payment (DSCR 0.75). This is a simulation, not a bank approval.
-8. **Five main risks:** (1) pessimistic DSCR below 1; (2) demand not proven; (3) licence and local rules not checked; (4) seasonality; (5) thin own capital.
+8. **Five main risks:** (1) pessimistic DSCR below 1; (2) demand not proven; (3) licence and local rules not checked; (4) seasonality; (5) own capital share, with the lender minimum UNKNOWN.
 9. **What could cause failure?** Low occupancy in the first two seasons, a delay in the permit, and a cost over-run in the building.
 10. **Recommendation:** do not sign the loan. Do four things first: get the permit position from the town hall; get two written quotes for the building; collect 10 written pre-booking commitments; show 6 months of fixed costs in a reserve. Then ask again.
 

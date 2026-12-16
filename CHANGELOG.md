@@ -2,6 +2,10 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.7
+- Removed the stress-test percentages and months (sales down 20 to 40, costs up 10 to 20, delay of 3 to 6). They came from memory. The size of each shock now comes from real data in a named source, supplier quotes or the past figures of the business, or from a test size that the user gives and the skill labels "test input, not a forecast".
+- The worked example no longer says "at least 3 months of fixed costs", "weak" or "a lender will ask for more". It shows the share as ESTIMATE and the lender minimum as UNKNOWN.
+
 ## 0.1.6
 - Removed the DSCR rule of thumb (1.2 to 1.3) from core/04-financial.md and from the example. It had no named source. The skill now writes "lender minimum DSCR: UNKNOWN" unless a named source gives it. Only the arithmetic stays: DSCR below 1.00 means the cash does not cover the debt service.
 - Rule 12 bank sentence: "No loan was requested." comes first, and the funding gap reads "not assessed (rule 12)".

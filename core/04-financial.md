@@ -27,14 +27,14 @@ Show the three side by side. Decide on the pessimistic case first.
 
 ## Stress tests
 Run each and show the effect on cash and DSCR:
-- Sales down 20 to 40 percent.
-- Costs up 10 to 20 percent.
-- Opening delay of 3 to 6 months.
+- Sales down.
+- Costs up.
+- Opening delay.
 - Loss of the largest customer.
 - Supply failure or price rise.
 - Wage rise.
 - Extra capital need.
-The percentages are test inputs, not forecasts. Say so. When a named source gives real ranges for the sector or the place (price lists, supplier quotes, sector statistics), use those ranges and cite the source.
+Do not set the size of a shock from memory. Take it from real data: a sector or place range in a named source, supplier quotes, price lists, or the past figures of that business. Show the size used and its source. If you have none, ask the user for a test size, label it "test input, not a forecast", and say that the result depends on it.
 
 ## Output
 One table with the three scenarios, the break-even point, the cash low point, the funding gap and the months to profit. State which numbers are ESTIMATE and which are VERIFIED.
