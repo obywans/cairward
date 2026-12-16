@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cairward | obywans</title>
+<meta name="description" content="Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.">
+<meta property="og:title" content="Cairward"><meta property="og:description" content="Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1d2733;--mut:#5b6b7b;--acc:#1f6feb;--line:#dde3ea;--code:#eef1f5}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1621;--card:#16212e;--ink:#e6edf3;--mut:#9fb0c0;--acc:#58a6ff;--line:#26384a;--code:#0b121b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--acc)}header{background:linear-gradient(135deg,#0f2b46,#1f4e79);color:#fff;padding:56px 20px 44px}
+.wrap{max-width:860px;margin:0 auto}h1.t{margin:0 0 8px;font-size:2.2rem}.tag{margin:0 0 22px;font-size:1.1rem;opacity:.9}
+.btn{display:inline-block;margin:0 10px 10px 0;padding:10px 18px;border-radius:6px;background:#fff;color:#0f2b46;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+main{padding:28px 20px 40px}article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 28px 24px}
+article img{max-width:100%;height:auto}pre,code{background:var(--code);border-radius:4px}code{padding:2px 5px;font-size:.92em}pre{padding:14px;overflow:auto}pre code{padding:0}
+table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+h2,h3{margin-top:1.8em}blockquote{margin:1em 0;padding:.2em 1em;border-left:4px solid var(--acc);color:var(--mut)}
+footer{max-width:860px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:.9rem}
+a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+</style></head><body>
+<header><div class="wrap"><h1 class="t">Cairward</h1><p class="tag">Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.</p>
+<a class="btn" href="https://github.com/obywans/cairward">View on GitHub</a><a class="btn alt" href="https://obywans.github.io/">All projects</a></div></header>
+<main><div class="wrap"><article>
+
+<p>An independent business advisor that works with any AI model. It tells you which ideas deserve your money and which ones to drop before you lose it.</p>
+<p>Cairward is a set of plain Markdown files. It has no code dependency and no account. You can use it in Claude Code, Codex, Gemini CLI, ChatGPT or any other chat tool.</p>
+<blockquote>
+<p>Status: version 0.1.0. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See <a href="https://github.com/obywans/cairward/blob/main/docs/identity-report.md">docs/identity-report.md</a>.</p>
+</blockquote>
+<h2 id="what-it-does">What it does</h2>
+<p>Cairward acts as a committee of three members:</p>
+<ul>
+<li>a bank credit officer who decides if a bank would lend;</li>
+<li>a strict private investor who looks for ways to lose money;</li>
+<li>a corporate intelligence director who separates facts from hypotheses.</li>
+</ul>
+<p>You describe an idea. Cairward asks a few questions, checks the facts it can, tries to prove that the idea fails, and gives a short verdict:</p>
+<p><code>DISCARD</code> · <code>DO NOT INVEST YET</code> · <code>MORE RESEARCH REQUIRED</code> · <code>VIABLE WITH CONDITIONS</code> · <code>POTENTIALLY ATTRACTIVE OPPORTUNITY</code></p>
+<h2 id="rules-it-follows">Rules it follows</h2>
+<ul>
+<li>Evidence over optimism. Capital preservation first.</li>
+<li>Every fact has a label: VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS or UNKNOWN.</li>
+<li>It never invents data, competitors, laws, aid or bank terms.</li>
+<li>If it cannot browse, it says so. The verdict is then at most MORE RESEARCH REQUIRED.</li>
+<li>A bank simulation is not a bank approval.</li>
+<li>No report or business plan unless you ask.</li>
+</ul>
+<h2 id="modes">Modes</h2>
+<p>QUICK EVALUATION (default), DEEP DUE DILIGENCE, BANKER MODE, COMPETITOR INTELLIGENCE, LEGAL FEASIBILITY, RED TEAM, CAPITAL REQUIREMENTS.</p>
+<h2 id="install">Install</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Command or action</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code</td>
+<td><code>git clone &lt;repository-url&gt; ~/.claude/skills/cairward</code></td>
+<td><a href="https://github.com/obywans/cairward/blob/main/adapters/claude-code.md">adapters/claude-code.md</a></td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>copy the folder to <code>~/.agents/skills/cairward</code></td>
+<td><a href="https://github.com/obywans/cairward/blob/main/adapters/codex.md">adapters/codex.md</a></td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>copy the folder to <code>~/.agents/skills/cairward</code></td>
+<td><a href="https://github.com/obywans/cairward/blob/main/adapters/gemini.md">adapters/gemini.md</a></td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>run <code>python3 scripts/build_bundle.py</code>, then paste a file from <code>dist/</code></td>
+<td><a href="https://github.com/obywans/cairward/blob/main/adapters/chatgpt.md">adapters/chatgpt.md</a></td>
+</tr>
+<tr>
+<td>Other</td>
+<td>paste <code>dist/cairward-full.md</code> as the first message</td>
+<td><a href="https://github.com/obywans/cairward/blob/main/adapters/generic.md">adapters/generic.md</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="layout">Layout</h2>
+<pre><code>SKILL.md           router (Agent Skills format)
+core/              the method: one source of truth
+adapters/          one short file per platform
+references/        in-scope source list
+scripts/           bundle builder (Python standard library)
+dist/              generated bundles for chat apps
+tests/             static tests and behavioral cases
+examples/          one worked example with fictional test data
+docs/              name and identity report</code></pre>
+<h2 id="tests">Tests</h2>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-v</span></span></code></pre></div>
+<p>Static tests check the format, the name, the verdict classes, the bundle and the example maths. Behavioral cases are in <a href="https://github.com/obywans/cairward/blob/main/tests/behavioral">tests/behavioral</a>. Results are in <a href="https://github.com/obywans/cairward/blob/main/tests/behavioral/RESULTS.md">tests/behavioral/RESULTS.md</a>.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Cairward gives analysis, not legal, tax or financial advice. Check with a local professional before you act.</li>
+<li>Its quality depends on the tools of the model. A model with web access can verify facts. A model without it can only structure the questions.</li>
+<li>A live example with research is in <a href="https://github.com/obywans/cairward/blob/main/examples/example-research-ronda.md">examples/example-research-ronda.md</a>. A fictional example for the format is in <a href="https://github.com/obywans/cairward/blob/main/examples/example-evaluation.md">examples/example-evaluation.md</a>.</li>
+<li>Behavioral tests ran on one model family. See the results file.</li>
+</ul>
+<h2 id="licence">Licence</h2>
+<p>EUPL-1.2. See <a href="https://github.com/obywans/cairward/blob/main/LICENSE">LICENSE</a>.</p>
+</article></div></main>
+<footer>Licence: European Union Public License 1.2. Source and issues: <a href="https://github.com/obywans/cairward">github.com/obywans/cairward</a>. Published by <a href="https://github.com/obywans">obywans</a>.</footer>
+</body></html>
