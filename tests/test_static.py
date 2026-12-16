@@ -365,5 +365,43 @@ class Rules019(unittest.TestCase):
         self.assertIn("## 0.1.9", self.read("CHANGELOG.md"))
 
 
+class Rules0110(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_dniy_is_an_unmet_condition(self):
+        t = self.read("core/07-verdict-and-modes.md")
+        self.assertIn("a condition is not met that the user can fix", t)
+        self.assertIn("unmet condition here, and not yet a bank blocker", t)
+
+    def test_warning_collateral_and_no_loan(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("the user states no other assets", t)
+        self.assertIn("If a loan filled the gap", t)
+
+    def test_single_wording_of_bank_sentence(self):
+        t = self.read("core/05-banking.md")
+        self.assertNotIn("On these data I would not lend", t)
+        self.assertIn("No loan was requested. I would not lend on these data.", t)
+
+    def test_gap_state_none_and_lender_not_applicable(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("funding gap: none (own money covers the need)", t)
+        self.assertIn("lender country: not applicable", t)
+
+    def test_labels_and_rule12_format(self):
+        self.assertIn("**PENDING**", self.read("core/00-principles.md"))
+        self.assertIn("USER-STATED / HYPOTHESIS / PENDING", self.read("core/02-interview.md"))
+        self.assertIn("answer 1, 7 and 10", self.read("core/07-verdict-and-modes.md"))
+
+    def test_sources_say_only_the_table_counts(self):
+        s = self.read("references/sources.md")
+        self.assertIn("Only the table", s)
+        self.assertIn("ENISA of the EU", s)
+
+    def test_changelog_has_0110(self):
+        self.assertIn("## 0.1.10", self.read("CHANGELOG.md"))
+
+
 if __name__ == "__main__":
     unittest.main()

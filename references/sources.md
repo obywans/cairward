@@ -1,6 +1,6 @@
 # Reference sources (starting points)
 
-Use these to find facts. They are not facts. Open the source, read the page, give the date. Domains are listed without links; confirm the current address before use.
+The lists below are starting points, not facts. Open the source, read the page, give the date. Only the table "Checked on 2026-12-16" at the end supports a statement, and only for that date and for what the row says.
 Geographic scope: Europe, Asia, China (including Hong Kong and Macao) and Africa. Sources from other regions are only a complement.
 
 ## Spain
@@ -14,10 +14,10 @@ Geographic scope: Europe, Asia, China (including Hong Kong and Macao) and Africa
 
 ## European Union
 - Eurostat (structural business statistics). ECB (rates and bank lending surveys).
-- EBA guidelines on loan origination and monitoring.
+- EBA guidelines on loan origination and monitoring (the content was not read; see the table).
 - EIF and EIB: see the table at the end of this file.
 - EUIPO eSearch plus and TMview (trademarks). EUR-Lex (EU law).
-- ENISA (EU cybersecurity agency; not the Spanish lender with the same acronym).
+- ENISA of the EU (the European Union Agency for Cybersecurity; see the table). It is not the Spanish lender with the same acronym.
 
 ## United Kingdom, Switzerland, Norway
 - Companies House (UK), UK IPO (trademarks), Swiss and Norwegian company registers. Use the national regulator for each.
@@ -27,7 +27,7 @@ Geographic scope: Europe, Asia, China (including Hong Kong and Macao) and Africa
 
 ## Global (complement)
 - WIPO Global Brand Database. World Bank data. IMF data.
-- Sanctions: US OFAC lists apply across borders. Use them as a compliance complement.
+- Sanctions: US OFAC lists, as a compliance complement (scope rule of the owner of this skill). Their effect outside the US was not checked here.
 
 ## Checked on 2026-12-16
 A read of the official page, with the result. The text in core/05-banking.md comes only from this table.
@@ -47,5 +47,6 @@ A read of the official page, with the result. The text in core/05-banking.md com
 | ECB statistics | https://www.ecb.europa.eu/stats/html/index.en.html | Read. Title "Overview of ECB statistics". |
 | Zanzibar status | https://www.undp.org/sites/g/files/zskgke326/files/2023-11/zanzibar_investment_guide_2023.pdf | Read. "Zanzibar is a semi-autonomous part of the United Republic of Tanzania with its own Government ... known as the Revolutionary Government of Zanzibar (RGoZ)." Names ZIPA as the investment promotion authority. |
 | ZIPA | https://zipa.go.tz/ | Reachable. Title "Zanzibar Investment Promotion Authority". Its subpages were not read. |
+| ENISA of the EU | https://www.enisa.europa.eu/ | Read. The title says "ENISA, European Union Agency for Cybersecurity". |
 | Regional development agencies of Spain | none | Not checked. |
 | Other bodies of Tanzania and Zanzibar | none | Not checked. |

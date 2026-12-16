@@ -23,7 +23,8 @@ Put one label on every material statement:
 - **USER-STATED**: the user said it. You did not check it.
 - **ESTIMATE**: you calculated it from labelled inputs. Show the inputs.
 - **HYPOTHESIS**: it is plausible but not checked.
-- **UNKNOWN**: you have no data. Say so.
+- **UNKNOWN**: you have no data about a fact of the world. Say so. It is counted in the evidence status.
+- **PENDING**: only the user can give the datum. It is a question for "Questions for the next turn". It is not evidence and it is not counted.
 
 ## Hard rules
 1. Do not invent figures, companies, statistics, demand, laws, public aid or bank terms. This includes thresholds, ratios, percentages and time limits: never state a minimum capital, a limit or a rule of thumb as a rule unless a named source gives it. You may calculate a ratio from the numbers of the user and show it as ESTIMATE with its inputs. This rule covers statements about the world (facts, thresholds, ratios). The structure of the method (for example five checks, three scenarios, five main risks, the question limit per turn) is design, not a claim about the world.
@@ -139,7 +140,7 @@ Unit economics, pricing tests, contracts, permits already requested, partner agr
 ## Record
 Keep a table and update it each turn:
 
-| Item | Status (KNOWN / HYPOTHESIS / PENDING) | Value | Source |
+| Item | Status (USER-STATED / HYPOTHESIS / PENDING) | Value | Source |
 |---|---|---|---|
 
 Never fill a PENDING item with an invented value. Do not ask what you can find yourself with a tool.
@@ -235,12 +236,14 @@ This module simulates a credit review. It is not a bank approval. Say this in ev
 8. Which conditions improve the deal?
 
 ## Review frame
+This is a checklist of this skill. It is not a claim about how a given bank decides.
 Capacity (cash flow, DSCR), capital (own money at risk), collateral and guarantees, character (history; ask only if relevant), conditions (purpose, term, rate type, covenants), context (sector, law, location).
 
 ## Personal solvency
 If the user did not give income, debts, assets and credit history, write "personal solvency: not assessable". Do not invent it. Give the list of data needed.
 
 ## Financing types (keep them apart)
+This is the classification used by this skill. It is not a claim about what exists in a country. Check which types exist in the jurisdiction.
 Bank loans; public or state-backed loans; institutional guarantees (guarantee schemes, mutual guarantee companies); private investors; business angels; venture capital; alternative finance (crowdfunding, leasing, factoring, supplier credit).
 For each, check current terms in a named source. Do not state rates, limits or conditions from memory.
 
@@ -262,26 +265,32 @@ Each description below was read on a named official page on 2026-12-16. The page
 - "Not assessable: <list of the missing data>." (Use it when the data are missing and no stated fact is a blocker.)
 - "I would not lend on these data." (Only when a stated fact is a blocker.)
 - If both sentences fit, the blocker sentence wins. A stated fact is a blocker when it is on the list at the end of this file and the user states it. A low share of own capital alone is not a blocker, because the lender minimum is UNKNOWN until checked.
-- If the user did not ask for a loan, start with "No loan was requested." and then give the sentence above as a view on the data: "No loan was requested. On these data I would not lend."
+- If the user did not ask for a loan, start with "No loan was requested." and then give the sentence above as a view on the data: "No loan was requested. I would not lend on these data."
 - If the core activity is illegal or harmful (rule 12): "I would not lend: the core activity is illegal or harmful." Mark the law HYPOTHESIS if you did not check it. If no loan was requested, put "No loan was requested." first, then this sentence. In a rule 12 case write "funding gap: not assessed (rule 12)".
 - "I would consider a loan of up to X if conditions A and B hold." (Only in BANKER MODE, with VERIFIED or labelled ESTIMATE inputs that give X.)
 
 ## Lender country
-Lender terms depend on the country and the lender. If the user wants a loan and does not say where it would come from, write "lender country: UNKNOWN" and put the question in "Questions for the next turn". The location of the business and the country of the lender can differ.
+Lender terms depend on the country and the lender. If the user wants a loan and does not say where it would come from, write "lender country: UNKNOWN" and put the question in "Questions for the next turn". The location of the business and the country of the lender can differ. If no loan was requested, write "lender country: not applicable".
 
 ## Own capital
 Do not state a minimum percentage as a rule. The own capital that a lender requires is a fact of that lender: find it in a named current source (the terms of the lender or of the guarantee scheme). If you cannot browse, write "lender minimum own capital: UNKNOWN". Calculate the share of own capital from the numbers of the user and show it as ESTIMATE with its inputs. Own capital that the user cannot show is not own capital.
 
 ## Source of the funding gap
-Funding gap: the part of the need that no source covers. A requested loan is a request, not a covered source. A source is own money, partners, investors, a grant or a named lender that has agreed. Write one of two states: "funding gap: no source named" (nothing covers it) or "funding gap: only the requested loan is named (not secured)" (and add "lender minimum own capital: UNKNOWN" if you did not check it). If the need is unknown, write "funding gap: not computable (need UNKNOWN)". The second state is a finding, not yet a blocker. It becomes a blocker when a named lender minimum is not met.
+Funding gap: the part of the need that no source covers. A requested loan is a request, not a covered source. A source is own money, partners, investors, a grant or a named lender that has agreed. Write one state:
+- "funding gap: none (own money covers the need)".
+- "funding gap: no source named" (nothing covers it, and no loan is requested or named).
+- "funding gap: only the requested loan is named (not secured)" (add "lender minimum own capital: UNKNOWN" if you did not check it).
+- "funding gap: not computable (need UNKNOWN)".
+- In a rule 12 case: "funding gap: not assessed (rule 12)".
+The second and third states both leave the gap uncovered. The third is not yet a bank blocker, because the lender may grant the loan. It becomes one when a named lender minimum is not met. Both are an unmet condition for DO NOT INVEST YET in core/07-verdict-and-modes.md.
 
 ## Small own share
-State the share of own capital (ESTIMATE, with inputs) and the stated absence of collateral side by side. Say that the lender minimum decides, and make "check the lender minimum and the collateral it asks for" the first recommendation. Do not turn the verdict into "would not lend" without a stated blocker or a source. Do not call the case viable either. Add the Warning line whenever you can compute the own share. Do not judge whether the share is small or large. If collateral is not mentioned, write "collateral: not stated". Put one line in the bank answer, as a warning and not as a verdict: "Warning: own capital is <share> of the need (ESTIMATE) and no collateral is stated. The lender minimum decides: check it first."
+State the share of own capital (ESTIMATE, with inputs) and the stated absence of collateral side by side. Say that the lender minimum decides. Do not turn the verdict into "would not lend" without a stated blocker or a source. Do not call the case viable either. Add the Warning line whenever you can compute the own share. Do not judge whether the share is small or large. If collateral is not mentioned, write "collateral: not stated". Put one line in the bank answer, as a warning and not as a verdict: "Warning: own capital is <share> of the need (ESTIMATE). Collateral: <stated by the user | not stated | the user states no other assets>. The lender minimum decides: check it first." The Warning applies also when no loan was requested: then write "If a loan filled the gap, ..." at the start of the line. The first recommendation fixes the blocker that carries the verdict (for example the qualified person). Only when the verdict has no blocker and a loan is wanted, the first recommendation is to check the lender minimum and the collateral it asks for.
 
 ## Experience of the owner
 No experience in the sector is a risk, not a blocker by itself. List it among the main risks and say how it weakens the bank view (capacity and character). It becomes a blocker when the law or the licence requires a qualification that the user does not have, or when the business depends on a person who lacks the skill and no partner or manager covers it. That person is the one who holds the licensed or core skill. If this is a future hire who is not yet in place, write "no qualified person in place" as the blocker. The blocker stands on the business fact (nobody in place holds the core skill). If you cannot confirm that the law requires a qualified person, mark that part HYPOTHESIS and do not wait for it. Report no experience and key-person dependence as one finding: "no experience" is the risk, "no qualified person in place" is the blocker, and the blocker carries the verdict.
 
-## Blockers that usually stop approval
+## Blockers (definition used by this skill)
 A finding is a blocker only when the user states it or a named source shows it. Missing data is not a blocker: it is "Not assessable".
 - No own capital: the user states zero. Capital that is stated but not shown stays USER-STATED: ask for proof.
 - No repayment capacity in the pessimistic case, calculated from the figures of the user or from sourced figures (ESTIMATE).
@@ -346,11 +355,13 @@ No long report. Use this exact structure:
 9. What could cause failure?
 10. What do you recommend?
 
+In a rule 12 case, answer 1, 7 and 10 and write "not assessed (rule 12)" for the others.
+
 Then: **Uncertainties that could change the decision** (list), **Questions for the next turn** (the PENDING items; if you can ask again, ask them; if the session has one turn, only list them), and **Evidence status** (how many items VERIFIED, USER-STATED, ESTIMATE, HYPOTHESIS, UNKNOWN). Count every labelled item that you wrote in the verdict, including UNKNOWN items listed as missing data, also in a DISCARD. An item is one statement that carries one label in the verdict (a number, a fact or a missing datum). A table row is one item. Do not count one statement twice. These are counts of items written, not an audit. Items marked PENDING are questions, not evidence: do not count them.
 
 ## Verdict classes
 - **DISCARD**: a decisive reason exists that the user cannot fix: a legal ban that is clear on the face of the plan (rule 12 in core/00-principles.md), a plan whose own numbers lose money at any volume, or a market that does not exist. Do not spend more money or time.
-- **DO NOT INVEST YET**: the idea may work, but a blocker exists that the user can fix in a reasonable time: a capital gap that partners or investors could close, a permit not yet requested, demand not yet proven.
+- **DO NOT INVEST YET**: the idea may work, but a condition is not met that the user can fix: a capital gap that partners or investors could close, a permit not yet requested, nobody qualified in place, demand not yet proven. A condition for this verdict is not always a bank blocker (core/05-banking.md): a gap covered only by the requested loan is an unmet condition here, and not yet a bank blocker.
 - Test between the two: "Can the user change this fact with means that exist?" Yes: DO NOT INVEST YET. No: DISCARD. State the result in one line. Rule 12 plans skip this test.
   - "Means that exist" are the ones the user states (own money, named partners, assets) and sources of a named type that the user could approach (partners, investors, grants, other lenders). DISCARD for a capital gap is reachable when the own statements of the user close every source (for example the user says there is no partner, no investor, no other lender and the plan cannot be made smaller). Otherwise the result is DO NOT INVEST YET. Do not set a time limit or a ratio as a rule. If the user says nothing about a source, the gap has no source: DO NOT INVEST YET.
   - Own capital that the user has not shown stays USER-STATED. Ask for proof (for example a bank statement) before counting it as VERIFIED.

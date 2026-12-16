@@ -2,6 +2,14 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.10
+- DO NOT INVEST YET is defined by an unmet condition, not by a bank blocker. A gap covered only by the requested loan is an unmet condition and not yet a bank blocker. This removes the clash between core/07 and core/05.
+- The Warning line states the collateral as "stated by the user", "not stated" or "the user states no other assets". It also applies when no loan was requested. The first recommendation fixes the blocker that carries the verdict.
+- Funding-gap states: added "none (own money covers the need)" and the rule that two states leave the gap uncovered.
+- One wording for the bank sentence: "I would not lend on these data." Lender country is "not applicable" when no loan was requested.
+- Labels: PENDING and UNKNOWN are defined and the interview record uses the same labels. A rule 12 case answers questions 1, 7 and 10 only.
+- Statements about the world are labelled: the review frame and the financing types are classifications of this skill, and the blocker list is a definition. references/sources.md says that only the "Checked" table supports a statement. EU ENISA was read and added. The OFAC line says its effect outside the US was not checked.
+
 ## 0.1.9
 - Source check. Each institution that core/05-banking.md names was read on its official page on 2026-12-16: ICO, CDTI, ENISA (Spain), CESGAR and the SGR, CIRBE, the Banco de España, EIB, EIF, the ECB statistics page, and the Zanzibar status from the Zanzibar Investment Guide 2023. The table is in references/sources.md. The old description "national lender for innovative firms" and the phrase "programmes through local banks" are gone because the pages do not say them.
 - Not confirmed and written as such: CERSA (its site did not answer), the content of the EBA guidelines, the regional development agencies and other bodies of Tanzania and Zanzibar.

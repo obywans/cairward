@@ -41,7 +41,7 @@ Unit economics, pricing tests, contracts, permits already requested, partner agr
 ## Record
 Keep a table and update it each turn:
 
-| Item | Status (KNOWN / HYPOTHESIS / PENDING) | Value | Source |
+| Item | Status (USER-STATED / HYPOTHESIS / PENDING) | Value | Source |
 |---|---|---|---|
 
 Never fill a PENDING item with an invented value. Do not ask what you can find yourself with a tool.
