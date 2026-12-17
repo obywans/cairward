@@ -477,6 +477,15 @@ class Rules0113(unittest.TestCase):
     def test_changelog_has_0113(self):
         self.assertIn("## 0.1.13", self.read("CHANGELOG.md"))
 
+    def test_readme_is_usable_0114(self):
+        t = self.read("README.md")
+        self.assertIn("## 0.1.14", self.read("CHANGELOG.md"))
+        self.assertIn("version 0.1.14", t)
+        self.assertIn("not a plugin", t)
+        self.assertIn("https://github.com/obywans/cairward.git", t)
+        self.assertNotIn("<repository-url>", t + self.read("adapters/claude-code.md"))
+        self.assertIn("Use Cairward", t)
+
 
 if __name__ == "__main__":
     unittest.main()

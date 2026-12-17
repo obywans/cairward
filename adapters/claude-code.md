@@ -4,7 +4,7 @@ Claude Code reads skills from `~/.claude/skills/<name>/SKILL.md` (user) or `.cla
 
 ## Install (user level)
 ```bash
-git clone <repository-url> ~/.claude/skills/cairward
+git clone https://github.com/obywans/cairward.git ~/.claude/skills/cairward
 ```
 Or copy the folder:
 ```bash
