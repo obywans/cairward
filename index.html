@@ -23,10 +23,12 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 <main><div class="wrap"><article>
 
 <p>An independent business advisor that works with any AI model. It tells you which ideas deserve your money and which ones to drop before you lose it.</p>
-<p>Cairward is a set of plain Markdown files. It has no code dependency and no account. You can use it in Claude Code, Codex, Gemini CLI, ChatGPT or any other chat tool.</p>
 <blockquote>
-<p>Status: version 0.1.13. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See <a href="https://github.com/obywans/cairward/blob/main/docs/identity-report.md">docs/identity-report.md</a>.</p>
+<p>Status: version 0.1.14. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See <a href="https://github.com/obywans/cairward/blob/main/docs/identity-report.md">docs/identity-report.md</a>.</p>
 </blockquote>
+<h2 id="what-it-is">What it is</h2>
+<p>Cairward is a <strong>skill</strong>: a folder of plain Markdown files that an AI model reads. It is not a plugin, not an app and not a program. It has no code dependency and no account. The command <code>/plugin install</code> does not apply to it.</p>
+<p>You install it by copying the folder, or you paste its text into a chat. Then you describe an idea and the model follows the Cairward method.</p>
 <h2 id="what-it-does">What it does</h2>
 <p>Cairward acts as a committee of three members:</p>
 <ul>
@@ -36,6 +38,81 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 </ul>
 <p>You describe an idea. Cairward asks a few questions, checks the facts it can, tries to prove that the idea fails, and gives a short verdict:</p>
 <p><code>DISCARD</code> · <code>DO NOT INVEST YET</code> · <code>MORE RESEARCH REQUIRED</code> · <code>VIABLE WITH CONDITIONS</code> · <code>POTENTIALLY ATTRACTIVE OPPORTUNITY</code></p>
+<h2 id="how-to-use-it">How to use it</h2>
+<p>Start the prompt with "Use Cairward". Give the idea, the money you have and the country. Example prompts:</p>
+<ul>
+<li><code>Use Cairward to evaluate this idea: a coffee cart at a train station. I have EUR 20,000 of my own money. Country: Spain.</code></li>
+<li><code>Use Cairward in BANKER MODE: would a bank lend for a small hotel? Here are the figures: ...</code></li>
+<li><code>Use Cairward to red team this plan: ...</code></li>
+</ul>
+<p>A correct answer starts with the line <code>VERDICT: &lt;class&gt;</code>, then ten numbered points. Cairward asks for the data it needs and labels every fact. If you see no VERDICT line, the skill was not loaded. See "If it does not work".</p>
+<h2 id="where-it-works">Where it works</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>How</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code (macOS, Linux)</td>
+<td>Clone the folder to <code>~/.claude/skills/cairward</code></td>
+<td>Loads as a skill (checked 2026-12-17). Details: <a href="https://github.com/obywans/cairward/blob/main/adapters/claude-code.md">adapters/claude-code.md</a></td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>Copy the folder to <code>~/.agents/skills/cairward</code></td>
+<td>Tested 2026-12-16. Name the skill in the prompt. See <a href="https://github.com/obywans/cairward/blob/main/adapters/codex.md">adapters/codex.md</a></td>
+</tr>
+<tr>
+<td>Gemini CLI</td>
+<td>Copy the folder to <code>~/.agents/skills/cairward</code></td>
+<td>Partly tested. See <a href="https://github.com/obywans/cairward/blob/main/adapters/gemini.md">adapters/gemini.md</a>. Antigravity CLI: not tested</td>
+</tr>
+<tr>
+<td>ChatGPT (web and apps)</td>
+<td>Paste the short text in Custom instructions, or upload the full file to a Project</td>
+<td>The text was tested with an OpenAI model through Codex. The ChatGPT app was not tested. See <a href="https://github.com/obywans/cairward/blob/main/adapters/chatgpt.md">adapters/chatgpt.md</a></td>
+</tr>
+<tr>
+<td>Phone apps (iOS, Android)</td>
+<td>No skill folders exist. Paste the text</td>
+<td>Not tested</td>
+</tr>
+<tr>
+<td>Claude apps (claude.ai, desktop)</td>
+<td>No package is published. Paste the full file as the first message</td>
+<td>Not tested</td>
+</tr>
+<tr>
+<td>Any other chat</td>
+<td>Paste the full file as the first message</td>
+<td>See <a href="https://github.com/obywans/cairward/blob/main/adapters/generic.md">adapters/generic.md</a></td>
+</tr>
+</tbody>
+</table>
+<p>Windows was not tested.</p>
+<h2 id="install">Install</h2>
+<p><strong>Claude Code</strong></p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/obywans/cairward.git ~/.claude/skills/cairward</span></code></pre></div>
+<p>Start a new session. To update later: <code>git -C ~/.claude/skills/cairward pull</code>.</p>
+<p><strong>Codex and Gemini CLI</strong></p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/obywans/cairward.git ~/.agents/skills/cairward</span></code></pre></div>
+<p><strong>Chat apps (ChatGPT, Gemini, Claude, others, also on a phone)</strong> Open one of these links, copy all the text and paste it:</p>
+<ul>
+<li>Short text, for the ChatGPT field "Custom instructions" (1,495 characters; the free plan allows 1,500): <a href="https://raw.githubusercontent.com/obywans/cairward/main/dist/chatgpt-custom-instructions.txt">chatgpt-custom-instructions.txt</a></li>
+<li>Full method, for a Project or as the first message of a chat: <a href="https://raw.githubusercontent.com/obywans/cairward/main/dist/cairward-full.md">cairward-full.md</a></li>
+</ul>
+<p>The short text gives less depth than the full method. Check the limit of your plan before you paste the full file.</p>
+<h2 id="if-it-does-not-work">If it does not work</h2>
+<ul>
+<li>The folder must be named <code>cairward</code> and must contain <code>SKILL.md</code>.</li>
+<li>Start a new session after you install. A running session does not see a new skill.</li>
+<li>Name the skill in the prompt: "Use Cairward ...". Codex did not use it without that.</li>
+<li>No VERDICT line in the answer means the model did not follow the method. Paste <code>cairward-full.md</code> as the first message.</li>
+</ul>
 <h2 id="rules-it-follows">Rules it follows</h2>
 <ul>
 <li>Evidence over optimism. Capital preservation first.</li>
@@ -47,43 +124,6 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 </ul>
 <h2 id="modes">Modes</h2>
 <p>QUICK EVALUATION (default), DEEP DUE DILIGENCE, BANKER MODE, COMPETITOR INTELLIGENCE, LEGAL FEASIBILITY, RED TEAM, CAPITAL REQUIREMENTS.</p>
-<h2 id="install">Install</h2>
-<table>
-<thead>
-<tr>
-<th>Tool</th>
-<th>Command or action</th>
-<th>Details</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Claude Code</td>
-<td><code>git clone &lt;repository-url&gt; ~/.claude/skills/cairward</code></td>
-<td><a href="https://github.com/obywans/cairward/blob/main/adapters/claude-code.md">adapters/claude-code.md</a></td>
-</tr>
-<tr>
-<td>Codex</td>
-<td>copy the folder to <code>~/.agents/skills/cairward</code></td>
-<td><a href="https://github.com/obywans/cairward/blob/main/adapters/codex.md">adapters/codex.md</a></td>
-</tr>
-<tr>
-<td>Gemini CLI</td>
-<td>copy the folder to <code>~/.agents/skills/cairward</code></td>
-<td><a href="https://github.com/obywans/cairward/blob/main/adapters/gemini.md">adapters/gemini.md</a></td>
-</tr>
-<tr>
-<td>ChatGPT</td>
-<td>run <code>python3 scripts/build_bundle.py</code>, then paste a file from <code>dist/</code></td>
-<td><a href="https://github.com/obywans/cairward/blob/main/adapters/chatgpt.md">adapters/chatgpt.md</a></td>
-</tr>
-<tr>
-<td>Other</td>
-<td>paste <code>dist/cairward-full.md</code> as the first message</td>
-<td><a href="https://github.com/obywans/cairward/blob/main/adapters/generic.md">adapters/generic.md</a></td>
-</tr>
-</tbody>
-</table>
 <h2 id="layout">Layout</h2>
 <pre><code>SKILL.md           router (Agent Skills format)
 core/              the method: one source of truth
@@ -94,8 +134,9 @@ dist/              generated bundles for chat apps
 tests/             static tests and behavioral cases
 examples/          one worked example with fictional test data
 docs/              name and identity report</code></pre>
+<p>Python is needed only to rebuild <code>dist/</code> with <code>python3 scripts/build_bundle.py</code>. The built files are in the repository.</p>
 <h2 id="tests">Tests</h2>
-<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-v</span></span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-v</span></span></code></pre></div>
 <p>Static tests check the format, the name, the verdict classes, the bundle and the example maths. Behavioral cases are in <a href="https://github.com/obywans/cairward/blob/main/tests/behavioral">tests/behavioral</a>. Results are in <a href="https://github.com/obywans/cairward/blob/main/tests/behavioral/RESULTS.md">tests/behavioral/RESULTS.md</a>.</p>
 <h2 id="limits">Limits</h2>
 <ul>
