@@ -4,7 +4,7 @@ An independent business advisor that works with any AI model. It tells you which
 
 Cairward is a set of plain Markdown files. It has no code dependency and no account. You can use it in Claude Code, Codex, Gemini CLI, ChatGPT or any other chat tool.
 
-> Status: version 0.1.11. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See [docs/identity-report.md](docs/identity-report.md).
+> Status: version 0.1.12. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See [docs/identity-report.md](docs/identity-report.md).
 
 ## What it does
 Cairward acts as a committee of three members:

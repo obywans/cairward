@@ -359,7 +359,7 @@ class Rules019(unittest.TestCase):
 
     def test_blocker_rule_and_item_definition(self):
         self.assertIn("Missing data is not a blocker", self.read("core/05-banking.md"))
-        self.assertIn("An item is one statement", self.read("core/07-verdict-and-modes.md"))
+        self.assertIn("Count each distinct labelled statement", self.read("core/07-verdict-and-modes.md"))
 
     def test_changelog_has_019(self):
         self.assertIn("## 0.1.9", self.read("CHANGELOG.md"))
@@ -413,7 +413,7 @@ class Rules0111(unittest.TestCase):
         self.assertIn("was not tested", t)
 
     def test_untested_adapters_say_so(self):
-        self.assertIn("Not tested", self.read("adapters/gemini.md"))
+        self.assertIn("Not tested in the Gemini CLI", self.read("adapters/gemini.md"))
         self.assertIn("Not tested", self.read("adapters/chatgpt.md"))
 
     def test_no_pending_line_and_single_verdict_class(self):
@@ -423,6 +423,34 @@ class Rules0111(unittest.TestCase):
 
     def test_changelog_has_0111(self):
         self.assertIn("## 0.1.11", self.read("CHANGELOG.md"))
+
+
+class Rules0112(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_coffee_experience_is_a_risk_only(self):
+        t = self.read("core/05-banking.md")
+        self.assertIn("A qualification blocker needs one of two things", t)
+        self.assertIn("Lack of experience in a simple trade", t)
+
+    def test_rule_1c(self):
+        self.assertIn("1c. Recommendations and risks follow rule 1", self.read("core/00-principles.md"))
+
+    def test_lender_country_never_deduced(self):
+        self.assertIn("Never deduce the lender country", self.read("core/05-banking.md"))
+        self.assertIn("never deduce it from the place of the business", self.read("core/02-interview.md"))
+
+    def test_evidence_counts_format(self):
+        self.assertIn("Write five whole numbers", self.read("core/07-verdict-and-modes.md"))
+
+    def test_gemini_adapter_reports_faults(self):
+        t = self.read("adapters/gemini.md")
+        self.assertIn("gemini-flash-latest", t)
+        self.assertIn("error 429", t)
+
+    def test_changelog_has_0112(self):
+        self.assertIn("## 0.1.12", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":

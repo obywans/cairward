@@ -4,7 +4,7 @@ description: "Independent business advisor that protects capital. Evaluates busi
 license: EUPL-1.2
 compatibility: "Works with any agent that reads Markdown. Browsing is optional. Without browsing, the verdict cannot be better than MORE RESEARCH REQUIRED."
 metadata:
-  version: "0.1.11"
+  version: "0.1.12"
   language: "en"
 ---
 

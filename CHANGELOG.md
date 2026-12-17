@@ -2,6 +2,14 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.12
+- Gemini test (the bundle as the first message, via the Gemini API, model gemini-flash-latest, 2026-12-16). Four fixes from it:
+  - A qualification blocker needs a qualification required by law (confirmed) or a core activity that only one kind of professional can do. Lack of experience in a simple trade, such as selling coffee, is a risk only.
+  - Rule 1c: recommendations and risks do not say how banks or markets usually act without a named source. They write the check instead.
+  - The lender country is never deduced from the place of the business. The skill asks it.
+  - The evidence counts are five whole numbers: each distinct labelled statement once, no item numbers, no remarks.
+- The Gemini adapter reports the test, its faults and its limits.
+
 ## 0.1.11
 - Codex test (codex-cli 0.177.3, 2026-12-16): the skill ran only when the prompt named it. The adapter now says so, and says that the AGENTS.md pointer was not tested.
 - The Gemini and ChatGPT adapters state "Not tested".

@@ -30,7 +30,7 @@ If the answers show a decisive blocker, stop and tell the user. Do not continue 
 ## Round 3: the person (only what the decision needs)
 - Which relevant experience does the user have? Do not assume any.
 - What time can the user give each week?
-- What financing does the user want, and for what? Which country and which lender, or type of lender, would it come from?
+- What financing does the user want, and for what? Which country and which lender, or type of lender, would it come from? Ask it: never deduce it from the place of the business.
 - Which assets or guarantees could the user offer? (Ask only for a bank evaluation.)
 - Existing debts and monthly commitments? (Ask only for a bank evaluation.)
 - What loss can the user accept? What is the deadline to decide?
