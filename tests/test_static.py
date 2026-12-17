@@ -413,8 +413,8 @@ class Rules0111(unittest.TestCase):
         self.assertIn("was not tested", t)
 
     def test_untested_adapters_say_so(self):
-        self.assertIn("Not tested in the Gemini CLI", self.read("adapters/gemini.md"))
-        self.assertIn("Not tested", self.read("adapters/chatgpt.md"))
+        self.assertIn("Gemini CLI 0.74.0", self.read("adapters/gemini.md"))
+        self.assertIn("The ChatGPT app was not tested", self.read("adapters/chatgpt.md"))
 
     def test_no_pending_line_and_single_verdict_class(self):
         t = self.read("core/07-verdict-and-modes.md")
@@ -451,6 +451,31 @@ class Rules0112(unittest.TestCase):
 
     def test_changelog_has_0112(self):
         self.assertIn("## 0.1.12", self.read("CHANGELOG.md"))
+
+
+class Rules0113(unittest.TestCase):
+    def read(self, rel):
+        return (ROOT / rel).read_text(encoding="utf-8")
+
+    def test_skill_md_carries_hard_rules(self):
+        t = self.read("SKILL.md")
+        self.assertIn("## Hard rules (apply even if you read no other file)", t)
+        self.assertIn("Never invent figures", t)
+        self.assertIn("Never say how banks usually act", t)
+        self.assertIn("VERDICT:", t)
+
+    def test_hard_rules_come_before_steps(self):
+        t = self.read("SKILL.md")
+        self.assertLess(t.index("## Hard rules"), t.index("## Steps"))
+
+    def test_adapters_report_tests_and_limits(self):
+        g = self.read("adapters/gemini.md")
+        self.assertIn("Path not in workspace", g)
+        self.assertIn("Antigravity CLI was not installed", g)
+        self.assertIn("Approximation", self.read("adapters/chatgpt.md"))
+
+    def test_changelog_has_0113(self):
+        self.assertIn("## 0.1.13", self.read("CHANGELOG.md"))
 
 
 if __name__ == "__main__":

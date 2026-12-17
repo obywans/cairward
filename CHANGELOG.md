@@ -2,6 +2,11 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.13
+- Gemini CLI test (0.74.0, 2026-12-17): the CLI found the skill, but in headless mode its file tool could not read the skill files, so the model ignored the rules and used thresholds of its own. `SKILL.md` now carries the hard rules itself ("Hard rules (apply even if you read no other file)").
+- The Gemini adapter reports the CLI result, the two untested workarounds, the quota limits and that Antigravity was not tested.
+- The ChatGPT adapter reports an approximation with the short instructions: four cases gave the right format and no invented thresholds. The app itself was not tested.
+
 ## 0.1.12
 - Gemini test (the bundle as the first message, via the Gemini API, model gemini-flash-latest, 2026-12-16). Four fixes from it:
   - A qualification blocker needs a qualification required by law (confirmed) or a core activity that only one kind of professional can do. Lack of experience in a simple trade, such as selling coffee, is a risk only.
