@@ -2,6 +2,9 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.15
+- Fix Pages generator line lengths. The method (`core/`), the `SKILL.md` rules and `dist/` do not change beyond the version number.
+
 ## 0.1.14
 - README rewritten. It now says that Cairward is a skill and not a plugin, gives the real clone command, example prompts, a table of tools with what was tested, links to the paste files for chat apps and phones, and a short "If it does not work" list.
 - `adapters/claude-code.md` has the real clone command. Before, it had the placeholder `<repository-url>`.
