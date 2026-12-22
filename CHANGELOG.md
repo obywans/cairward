@@ -2,6 +2,9 @@
 
 Each version builds on the one before. No version is removed.
 
+## 0.1.16
+- Corrected the README version status and made the static README test read the current version from `SKILL.md`. Version 0.1.15 changed the skill metadata and changelog but left the README and test at 0.1.14.
+
 ## 0.1.15
 - Fix Pages generator line lengths. The method (`core/`), the `SKILL.md` rules and `dist/` do not change beyond the version number.
 

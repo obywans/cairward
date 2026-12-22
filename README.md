@@ -2,7 +2,7 @@
 
 An independent business advisor that works with any AI model. It tells you which ideas deserve your money and which ones to drop before you lose it.
 
-> Status: version 0.1.14. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See [docs/identity-report.md](docs/identity-report.md).
+> Status: version 0.1.16. EUIPO and TMview were searched (no identical mark; a close one exists), so the name is not legally cleared. See [docs/identity-report.md](docs/identity-report.md).
 
 ## What it is
 Cairward is a **skill**: a folder of plain Markdown files that an AI model reads. It is not a plugin, not an app and not a program. It has no code dependency and no account. The command `/plugin install` does not apply to it.

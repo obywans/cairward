@@ -477,10 +477,14 @@ class Rules0113(unittest.TestCase):
     def test_changelog_has_0113(self):
         self.assertIn("## 0.1.13", self.read("CHANGELOG.md"))
 
-    def test_readme_is_usable_0114(self):
+    def test_readme_is_usable(self):
+        skill = self.read("SKILL.md")
+        version = re.search(r'^\s*version:\s*"([^"]+)"', skill, re.M)
+        self.assertIsNotNone(version, "SKILL.md version missing")
+        version = version.group(1)
         t = self.read("README.md")
-        self.assertIn("## 0.1.14", self.read("CHANGELOG.md"))
-        self.assertIn("version 0.1.14", t)
+        self.assertIn("## " + version, self.read("CHANGELOG.md"))
+        self.assertIn("version " + version, t)
         self.assertIn("not a plugin", t)
         self.assertIn("https://github.com/obywans/cairward.git", t)
         self.assertNotIn("<repository-url>", t + self.read("adapters/claude-code.md"))
