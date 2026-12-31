@@ -2,9 +2,11 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cairward | obywans</title>
 <meta name="description" content="Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.">
+<link rel="canonical" href="https://obywans.github.io/cairward/"><link rel="icon" href="https://obywans.github.io/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://obywans.github.io/cairward/">
 <meta property="og:title" content="Cairward"><meta property="og:description" content="Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.">
 <style>
-:root{--bg:#f7f8fa;--card:#fff;--ink:#1d2733;--mut:#5b6b7b;--acc:#1f6feb;--line:#dde3ea;--code:#eef1f5}
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1d2733;--mut:#5b6b7b;--acc:#1a5fd0;--line:#dde3ea;--code:#eef1f5}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1621;--card:#16212e;--ink:#e6edf3;--mut:#9fb0c0;--acc:#58a6ff;--line:#26384a;--code:#0b121b}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
 font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
@@ -13,12 +15,12 @@ a{color:var(--acc)}header{background:linear-gradient(135deg,#0f2b46,#1f4e79);col
 .btn{display:inline-block;margin:0 10px 10px 0;padding:10px 18px;border-radius:6px;background:#fff;color:#0f2b46;text-decoration:none;font-weight:600}
 .btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
 main{padding:28px 20px 40px}article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 28px 24px}
-article img{max-width:100%;height:auto}pre,code{background:var(--code);border-radius:4px}
+article{overflow-wrap:anywhere}pre,table{overflow-wrap:normal}article img{max-width:100%;height:auto}pre,code{background:var(--code);border-radius:4px}
 code{padding:2px 5px;font-size:.92em}pre{padding:14px;overflow:auto}pre code{padding:0}
-table{border-collapse:collapse;display:block;overflow:auto;max-width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.scroll{overflow:auto;max-width:100%;margin:1em 0}table{border-collapse:collapse}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
 h2,h3{margin-top:1.8em}blockquote{margin:1em 0;padding:.2em 1em;border-left:4px solid var(--acc);color:var(--mut)}
 footer{max-width:860px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:.9rem}
-a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+a:focus-visible,pre:focus-visible,.scroll:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 </style></head><body>
 <header><div class="wrap"><h1 class="t">Cairward</h1><p class="tag">Independent, portable business advisor: evidence-first viability, investment and bank-credit evaluation for any AI model.</p>
 <a class="btn" href="https://github.com/obywans/cairward">View on GitHub</a><a class="btn alt" href="https://github.com/obywans/cairward/releases/latest">Latest release</a>
@@ -50,7 +52,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 </ul>
 <p>A correct answer starts with the line <code>VERDICT: &lt;class&gt;</code>, then ten numbered points. Cairward asks for the data it needs and labels every fact. If you see no VERDICT line, the skill was not loaded. See "If it does not work".</p>
 <h2 id="where-it-works">Where it works</h2>
-<table>
+<div class="scroll"><table>
 <thead>
 <tr>
 <th>Tool</th>
@@ -95,7 +97,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 <td>See <a href="https://github.com/obywans/cairward/blob/main/adapters/generic.md">adapters/generic.md</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Windows was not tested.</p>
 <h2 id="install">Install</h2>
 <p><strong>Claude Code</strong></p>
@@ -155,4 +157,7 @@ docs/              name and identity report</code></pre>
 <footer>Licence: European Union Public License 1.2. Source and issues:
 <a href="https://github.com/obywans/cairward">github.com/obywans/cairward</a>.
 Published by <a href="https://github.com/obywans">obywans</a>.</footer>
+<script>function stops(){document.querySelectorAll("pre,.scroll").forEach(function(e){
+if(e.scrollWidth>e.clientWidth)e.tabIndex=0;else e.removeAttribute("tabindex")})}
+stops();addEventListener("resize",stops);addEventListener("load",stops)</script>
 </body></html>
